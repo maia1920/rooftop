@@ -1,0 +1,113 @@
+* {box-sizing: border-box;
+margin:0 ;
+font-family:"Roboto", sans-serif;
+}
+header li{ display:inline-block;
+width: 4%;
+text-transform: uppercase;
+}
+
+header>ul{ padding:0;}
+
+header { text-align: center;}
+
+#logo{ width: 20%;
+padding-top: 15px;
+vertical-align: middle;}
+
+#logo img{ width: 66.81px;
+height : 79.38px;
+}
+#sec01{ height: 78vh;
+background-image:url(header-bg.png) ;
+background-repeat: no-repeat;
+background-size: contain;
+background-position: center;
+position: relative;
+}
+
+#title{
+    text-align: center;
+    padding-top: 20%; 
+    color: white;
+    font-size: 80px;
+    font-family: "Playfair Display SC", serif;
+}
+hr {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid white;
+}
+.line{ position: absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+}
+#subtitle{
+    text-align: center;
+    color:white;
+    font-family: "Playfair Display SC", serif;
+    font-size: 15px;
+}  
+.menu{
+    width: 92px;
+    text-align: center;
+    background-image: url(view-menu-bg.png);
+    height: 180px;
+    line-height: 180px;
+    position: fixed;
+    left: 0;
+    top: 35%;
+}                   
+.menu p { transform: rotate(90deg);
+    transition: 0.5s;}
+
+.menu:hover p{ transform: rotate(0);}
+.book{
+    width: 92px;
+    text-align: center;
+    background-image: url(book-table-bg.png);
+    height:180px;
+    line-height: 180px;
+    position: fixed;
+    right:0;
+    top:35%;
+    font-size: 15px;
+}
+.book p { transform: rotate(-90deg);
+    transition: 0.5s;}
+    .book:hover p{ transform: rotate(0);}
+    
+    .appe{
+        font-size: 22px;
+        top: 115%;
+        position: relative;
+        left: 50%;
+        font-weight: 400;
+        background-color:beige;
+        line-height: 600%;
+        margin-right: 65%; 
+        text-align: center; 
+        h5{ font-family: "playfair Display", serif;
+        font-style: italic;}
+    }
+    .list{
+        text-align: center;
+        font-weight: 3px;
+        font-size: 15px;
+        
+      h6{
+        font-weight: 3px;
+        color: grey;
+        font-size: 15px;
+    }
+}
+.daily{
+    text-align: left;
+    font-family: "Playfair Display SC", serif;
+    margin-right: 65%;
+    line-height: 600%;
+    padding-right: 55px;
+}
+    
